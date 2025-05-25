@@ -41,11 +41,11 @@ O sistema tem como objetivo modernizar, automatizar e otimizar os processos de p
 
 ## 1.3 Atores Principais
 
-### **Operador:** Realiza operações de monitoramento, controle dos equipamentos, emissão de relatórios, reversões e liberações logísticas.
-### **Sistema Comercial:** Responsável por informar a demanda de produção, oriunda dos pedidos dos clientes.
-### **Sistema PCP (Planejamento e Controle de Produção):** Recebe a demanda do comercial, gera ordens de produção e coordena a execução.
-### **Central de Monitoramento:** Interface utilizada pelos operadores para visualizar e interagir com o estado da produção em tempo real.
-### **Sensores:** Camada de comunicação que lê os dados dos sensores físicos e os disponibiliza ao sistema.
+- **Operador:** Realiza operações de monitoramento, controle dos equipamentos, emissão de relatórios, reversões e liberações logísticas.
+- **Sistema Comercial:** Responsável por informar a demanda de produção, oriunda dos pedidos dos clientes.
+- **Sistema PCP (Planejamento e Controle de Produção):** Recebe a demanda do comercial, gera ordens de produção e coordena a execução.
+- **Central de Monitoramento:** Interface utilizada pelos operadores para visualizar e interagir com o estado da produção em tempo real.
+- **Sensores:** Camada de comunicação que lê os dados dos sensores físicos e os disponibiliza ao sistema.
 
 ---
 
