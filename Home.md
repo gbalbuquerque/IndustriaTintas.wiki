@@ -10,16 +10,16 @@ O sistema tem como objetivo modernizar, automatizar e otimizar os processos de p
 
 ## 1.2 Fluxo Geral do Sistema conforme solicitado no projeto!
 
-  - **Diagrama de caso de uso**
+  - [2. Diagrama de Casos de Uso](https://github.com/gbalbuquerque/IndustriaTintas/wiki/2.-Diagrama-de-Casos-de-Uso)
    - Este diagrama mostra as principais funcionalidades do sistema e como os diferentes atores interagem com ele.
 
-  - **Casos de uso detalhados**
+  - [3. Casos de uso detalhados](https://github.com/gbalbuquerque/IndustriaTintas/wiki/3.-Casos-de-uso-detalhados)
    - No link, detalhamos cada caso de uso, mostrando o fluxo principal, fluxos alternativos, pré-condições e pós-condições.
 
-  - **Diagrama de classes**
+  - [4. Diagrama de classes](https://github.com/gbalbuquerque/IndustriaTintas/wiki/4.-Diagrama-de-classes)
    - Serve para modelar a estrutura do sistema completo, mostrando as classes, relacionamento entre as classes e multiplicidade (cardinalidade).
 
-  - **Diagrama de sequencias**
+  - [5. Diagramas de Sequência](https://github.com/gbalbuquerque/IndustriaTintas/wiki/5.-Diagramas-de-Sequência)
    - Monitorar Operação;
    - Reverter Operação;
    - Liberar Caminhões;
@@ -28,10 +28,10 @@ O sistema tem como objetivo modernizar, automatizar e otimizar os processos de p
    - Enviar ordens de produção;
    - Enviar dados de produção;
 
-  - **Diagrama de estados**
+  - [6. Diagrama de Estados](https://github.com/gbalbuquerque/IndustriaTintas/wiki/6.-Diagrama-de-Estados)
    - Focado em mostrar a ação de cada classe em operação.
 
-  - **Diagrama de atividades**
+  - [7. Diagrama de Atividades](https://github.com/gbalbuquerque/IndustriaTintas/wiki/7.-Diagrama-de-Atividades)
    - Serve para modelar os fluxos de processos, representando o passo a passo de uma atividade, processo ou funcionalidade do sistema, incluindo decisões, paralelismos e caminhos alternativos.
 
   - **Diagramas de Componentes e Integração**
