@@ -37,24 +37,15 @@ O sistema tem como objetivo modernizar, automatizar e otimizar os processos de p
 ### **Diagramas de Componentes e Integração**
    - Representa a arquitetura física do sistema, mostrando como o software é dividido em componentes (módulos, bibliotecas, serviços, APIs) e como eles se relacionam.
 
----
-
-## 1.3 Atores Principais
-
-- **Operador:** Realiza operações de monitoramento, controle dos equipamentos, emissão de relatórios, reversões e liberações logísticas.
-- **Sistema Comercial:** Responsável por informar a demanda de produção, oriunda dos pedidos dos clientes.
-- **Sistema PCP (Planejamento e Controle de Produção):** Recebe a demanda do comercial, gera ordens de produção e coordena a execução.
-- **Central de Monitoramento:** Interface utilizada pelos operadores para visualizar e interagir com o estado da produção em tempo real.
-- **Sensores:** Camada de comunicação que lê os dados dos sensores físicos e os disponibiliza ao sistema.
 
 ---
 
 
-## 1.4 Conclusão
+## 1.3 Conclusão
 
 Este sistema busca digitalizar e automatizar todos os processos operacionais de uma indústria de tintas, trazendo ganhos em produtividade, rastreabilidade, controle e segurança operacional.
 
-## 1.5 Integrantes:
+## 1.4 Integrantes:
 
 - Bruno Basso -> 22.123.067-5;
 - Gabriel Balbine ->
