@@ -1,6 +1,6 @@
-# 🏭 Wiki - Sistema de Gestão de Produção para Indústria de Tintas
+# 1 Wiki - Sistema de Gestão de Produção para Indústria de Tintas
 
-## 📜 Visão Geral do Projeto
+## 1.1 Visão Geral do Projeto
 
 O projeto consiste no desenvolvimento de um sistema de gestão para uma indústria de tintas que atualmente opera de forma manual, utilizando registros em fichas físicas. 
 
@@ -8,18 +8,18 @@ O sistema tem como objetivo modernizar, automatizar e otimizar os processos de p
 
 ---
 
-## 🔗 Fluxo Geral do Sistema conforme solicitado no projeto!
+## 1.2 Fluxo Geral do Sistema conforme solicitado no projeto!
 
-1. **Diagrama de caso de uso**
+  - **Diagrama de caso de uso**
    - Este diagrama mostra as principais funcionalidades do sistema e como os diferentes atores interagem com ele.
 
-2. **Casos de uso detalhados**
+  - **Casos de uso detalhados**
    - No link, detalhamos cada caso de uso, mostrando o fluxo principal, fluxos alternativos, pré-condições e pós-condições.
 
-3. **Diagrama de classes**
+  - **Diagrama de classes**
    - Serve para modelar a estrutura do sistema completo, mostrando as classes, relacionamento entre as classes e multiplicidade (cardinalidade).
 
-4. **Diagrama de sequencias**
+  - **Diagrama de sequencias**
    - Monitorar Operação;
    - Reverter Operação;
    - Liberar Caminhões;
@@ -28,18 +28,18 @@ O sistema tem como objetivo modernizar, automatizar e otimizar os processos de p
    - Enviar ordens de produção;
    - Enviar dados de produção;
 
-5. **Diagrama de estados**
+  - **Diagrama de estados**
    - Focado em mostrar a ação de cada classe em operação.
 
-6. **Diagrama de atividades**
+  - **Diagrama de atividades**
    - Serve para modelar os fluxos de processos, representando o passo a passo de uma atividade, processo ou funcionalidade do sistema, incluindo decisões, paralelismos e caminhos alternativos.
 
-7. **Diagramas de Componentes e Integração**
+  - **Diagramas de Componentes e Integração**
    - Representa a arquitetura física do sistema, mostrando como o software é dividido em componentes (módulos, bibliotecas, serviços, APIs) e como eles se relacionam.
 
 ---
 
-## 👥 Atores Principais
+## 1.3 Atores Principais
 
 - **Operador:** Realiza operações de monitoramento, controle dos equipamentos, emissão de relatórios, reversões e liberações logísticas.
 - **Sistema Comercial:** Responsável por informar a demanda de produção, oriunda dos pedidos dos clientes.
@@ -50,11 +50,11 @@ O sistema tem como objetivo modernizar, automatizar e otimizar os processos de p
 ---
 
 
-## 📑 Conclusão
+## 1.4 Conclusão
 
 Este sistema busca digitalizar e automatizar todos os processos operacionais de uma indústria de tintas, trazendo ganhos em produtividade, rastreabilidade, controle e segurança operacional.
 
-## 🧑‍🧑‍🧒‍🧒 Integrantes:
+## 1.5 Integrantes:
 
 - Bruno Basso -> 22.123.067-5;
 - Gabriel Balbine ->
