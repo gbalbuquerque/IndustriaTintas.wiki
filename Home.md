@@ -34,7 +34,7 @@ O sistema tem como objetivo modernizar, automatizar e otimizar os processos de p
 ### [7. Diagrama de Atividades](https://github.com/gbalbuquerque/IndustriaTintas/wiki/7.-Diagrama-de-Atividades)
    - Serve para modelar os fluxos de processos, representando o passo a passo de uma atividade, processo ou funcionalidade do sistema, incluindo decisões, paralelismos e caminhos alternativos.
 
-### **Diagramas de Componentes e Integração**
+### [8. Diagramas de Componentes e Integração](https://github.com/gbalbuquerque/IndustriaTintas/wiki/8.-Diagramas-de-Componentes-e-Integração)
    - Representa a arquitetura física do sistema, mostrando como o software é dividido em componentes (módulos, bibliotecas, serviços, APIs) e como eles se relacionam.
 
 
