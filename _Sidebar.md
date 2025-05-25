@@ -1,7 +1,6 @@
 # 📚 Índice
 
 - 🏠 [Home](Home)
-  - ✏️⚙️ Sistema de Gestão de Produção para Indústria de Tintas
 
 - 📊 **Diagramas**
   - 2️⃣ [Diagrama de Casos de Uso](2.-Diagrama-de-Casos-de-Uso)
