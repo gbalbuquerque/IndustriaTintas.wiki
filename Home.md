@@ -45,6 +45,8 @@ O sistema tem como objetivo modernizar, automatizar e otimizar os processos de p
 
 Este sistema busca digitalizar e automatizar todos os processos operacionais de uma indústria de tintas, trazendo ganhos em produtividade, rastreabilidade, controle e segurança operacional.
 
+---
+
 ## 1.4 Equipe de Desenvolvimento
 
 Uma equipe dedicada a transformar o controle de locações da VL!
