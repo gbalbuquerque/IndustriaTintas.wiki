@@ -1,4 +1,4 @@
-# 🖌️🎨 Wiki - Sistema de Gestão de Produção para Indústria de Tintas
+# 🖌️🎨 Sistema de Gestão de Produção para Indústria de Tintas
 
 ## 1.1 Visão Geral do Projeto
 
