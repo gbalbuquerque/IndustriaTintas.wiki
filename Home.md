@@ -45,9 +45,11 @@ O sistema tem como objetivo modernizar, automatizar e otimizar os processos de p
 
 Este sistema busca digitalizar e automatizar todos os processos operacionais de uma indústria de tintas, trazendo ganhos em produtividade, rastreabilidade, controle e segurança operacional.
 
-## 1.4 Integrantes:
+## 1.4 Equipe de Desenvolvimento
 
-- Bruno Basso -> 22.123.067-5;
-- Gabriel Balbine ->
-- Gabriela Ciocci ->
-- Guilherme Albuquerque ->
+Uma equipe dedicada a transformar o controle de locações da VL!
+
+*   **Bruno Basso** ➔ 22.123.067-5
+*   **Gabriel Balbine** ➔ 22.222.001-4
+*   **Gabriela Ciocci** ➔ 22.222.032-9
+*   **Guilherme Albuquerque** ➔ 22.224.024-4
