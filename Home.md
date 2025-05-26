@@ -49,8 +49,6 @@ Este sistema busca digitalizar e automatizar todos os processos operacionais de 
 
 ## 1.4 Equipe de Desenvolvimento
 
-Uma equipe dedicada a transformar o controle de locações da VL!
-
 *   **Bruno Basso** ➔ 22.123.067-5
 *   **Gabriel Balbine** ➔ 22.222.001-4
 *   **Gabriela Ciocci** ➔ 22.222.032-9
